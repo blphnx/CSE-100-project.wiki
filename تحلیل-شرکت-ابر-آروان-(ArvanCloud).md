@@ -1,5 +1,5 @@
 <div dir="rtl">
-# 🌩️ تحلیل شرکت ابر آروان (ArvanCloud)
+#  تحلیل شرکت ابر آروان (ArvanCloud)
 
 ## 🔹 معرفی شرکت
 **ابر آروان** یکی از بزرگ‌ترین شرکت‌های ارائه‌دهندهٔ خدمات ابری (Cloud Computing) در ایران است که فعالیت خود را از سال **۱۳۹۴** آغاز کرد.  
@@ -22,24 +22,24 @@
 
 ## 🔹 ساختار خدمات (Service Architecture)
 
-### ☁️ زیرساخت ابری (IaaS)
+###  زیرساخت ابری (IaaS)
 - سرور ابری (Cloud Server)
 - سرور GPU
 - شبکه خصوصی (VPC)
 - Load Balancer
 
-### 🌐 شبکه توزیع محتوا (CDN)
+###  شبکه توزیع محتوا (CDN)
 - توزیع محتوای استاتیک و داینامیک
 - کاهش تأخیر (Latency)
 - افزایش دسترس‌پذیری و سرعت وب‌سایت‌ها
 
-### 🔐 امنیت
+###  امنیت
 - DDoS Protection
 - Firewall ابری
 - SSL/TLS
 - Web Application Firewall (WAF)
 
-### 🗄️ ذخیره‌سازی
+###  ذخیره‌سازی
 - Object Storage
 - Backup & Snapshot
 - Storage مقیاس‌پذیر
